@@ -8,6 +8,10 @@
 
 ---
 
+### ✅  Ecolab Inc
+[安装轻松签/Install Esign](itms-services://?action=download-manifest&url=https://app-trick.github.io/iOS/plist/com.nubbhptpdt.dujxwyrc.plist)
+
+[证书下载/Download Certificate](/iOS/cert/Ecolab%20Inc.zip)
 ### ❌ (已撤销) Chengdu Railway Bureau
 [证书下载/Download Certificate](/iOS/cert/Chengdu%20Railway%20Bureau.zip)
 ### ❌ (已撤销) RAKUTEN SECURITIES,INC
