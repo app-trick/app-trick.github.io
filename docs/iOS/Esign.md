@@ -8,15 +8,13 @@
 
 ---
 
-### ✅  Ecolab Inc
-[安装轻松签/Install Esign](itms-services://?action=download-manifest&url=https://app-trick.github.io/iOS/plist/com.rcbiuvliol.uvflrptz.plist)
-
+### ❌ (已撤销) Ecolab Inc
 [证书下载/Download Certificate](/iOS/cert/Ecolab%20Inc.zip)
 ### ❌ (已撤销) Chengdu Railway Bureau
 [证书下载/Download Certificate](/iOS/cert/Chengdu%20Railway%20Bureau.zip)
 ### ❌ (已撤销) RAKUTEN SECURITIES,INC
 [证书下载/Download Certificate](/iOS/cert/RAKUTEN%20SECURITIES%2CINC.zip)
-### ❌ (已撤销) Beihang University
+### ❌ (已撤销，已过期) Beihang University
 [证书下载/Download Certificate](/iOS/cert/Beihang%20University.zip)
 ### ❌ (已撤销) HSBC Bank plc
 [证书下载/Download Certificate](/iOS/cert/HSBC%20Bank%20plc.zip)
