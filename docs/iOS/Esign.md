@@ -9,7 +9,7 @@
 ---
 
 ### ✅  NongHyup Agribusiness Group Inc
-[安装轻松签/Install Esign](itms-services://?action=download-manifest&url=https://app-trick.github.io/iOS/plist/com.yzwtrjbcif.owqfuuuo.plist)
+[安装轻松签/Install Esign](itms-services://?action=download-manifest&url=https://app-trick.github.io/iOS/plist/com.fhwwwykano.yueamtuy.plist)
 
 [证书下载/Download Certificate](/iOS/cert/NongHyup%20Agribusiness%20Group%20Inc.zip)
 ### ❌ (已撤销) Ecolab Inc
