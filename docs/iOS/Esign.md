@@ -36,5 +36,3 @@
 [证书下载/Download Certificate](/iOS/cert/Forevermark%20%20Marketing%28Shanghai%20%29%20Limited.zip)
 ### ❌ (已撤销) China Academy of Railway Sciences
 [证书下载/Download Certificate](/iOS/cert/China%20Academy%20of%20Railway%20Sciences.zip)
-### ❌ (已撤销) Commission on Elections
-[证书下载/Download Certificate](/iOS/cert/Commission%20on%20Elections.zip)
