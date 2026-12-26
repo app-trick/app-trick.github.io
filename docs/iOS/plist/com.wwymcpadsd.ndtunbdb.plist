@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://app-trick.github.io/iOS/ipa/com.dxyhzunyle.focvppdt.ipa</string>
+					<string>https://app-trick.github.io/iOS/ipa/com.wwymcpadsd.ndtunbdb.ipa</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -25,7 +25,7 @@
 			<key>metadata</key>
 			<dict>
 				<key>bundle-identifier</key>
-				<string>com.dxyhzunyle.focvppdt</string>
+				<string>com.wwymcpadsd.ndtunbdb</string>
 				<key>bundle-version</key>
 				<string>1</string>
 				<key>kind</key>

@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://app-trick.github.io/iOS/ipa/com.yygdzlfhve.earclesw.ipa</string>
+					<string>https://app-trick.github.io/iOS/ipa/com.bymaxsogam.wrlrodkj.ipa</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -25,7 +25,7 @@
 			<key>metadata</key>
 			<dict>
 				<key>bundle-identifier</key>
-				<string>com.yygdzlfhve.earclesw</string>
+				<string>com.bymaxsogam.wrlrodkj</string>
 				<key>bundle-version</key>
 				<string>1</string>
 				<key>kind</key>
