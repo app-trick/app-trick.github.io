@@ -9,7 +9,7 @@
 ---
 
 ### ✅  Yonsei Medical Center
-[安装轻松签/Install Esign](itms-services://?action=download-manifest&url=https://app-trick.github.io/iOS/plist/com.byckuupfbq.fycmjuhj.plist)
+[安装轻松签/Install Esign](itms-services://?action=download-manifest&url=https://app-trick.github.io/iOS/plist/com.bcfstfjfeu.ylajjftq.plist)
 
 [证书下载/Download Certificate](/iOS/cert/Yonsei%20Medical%20Center.zip)
 ### ❌ (已撤销) NongHyup Agribusiness Group Inc
